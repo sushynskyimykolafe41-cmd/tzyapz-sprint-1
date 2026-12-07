@@ -161,4 +161,4 @@ GitHub Issues: [звіти спринта 3 (мітка `sprint:3`)](https://git
 - Публічне demo оновлюється і скидає дані: перед повторним виконанням звіряйте адреси й тексти елементів з екраном.
 
 
-> **Примітка (спринт 5, 03.12.2026):** після Run 2 нумерацію змінено. Актуально: BUG-002…BUG-013 = issues #1–#12 (BUG-001 знято: TC-011 у Run 2 — passed; BUG-013 — новий дефект Run 2, TC-010). Посилання #18–#29 нижче застаріли; актуальний реєстр — [issues з міткою sprint:3](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues?q=label%3A%22sprint%3A3%22) і таблиця «Реєстр дефектів demo і модуля» в розділі 5 Звіту про якість (`docs/sprint5/quality-report.pdf`).
+> **Примітка (спринт 5, 03.12.2026):** після Run 2 нумерацію змінено. Актуально: BUG-002…BUG-013 = issues #1–#12 (BUG-001 знято: TC-011 у Run 2 — passed; BUG-013 — новий дефект Run 2, TC-010). Посилання #18–#29 вище застаріли; актуальний реєстр — [issues з міткою sprint:3](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues?q=label%3A%22sprint%3A3%22) і таблиця «Реєстр дефектів demo і модуля» в розділі 5 Звіту про якість (`docs/sprint5/quality-report.pdf`).
