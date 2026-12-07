@@ -54,6 +54,22 @@ Demo: https://buggy.justtestit.org · Трекер дефектів: [GitHub Iss
 - `docs/sprint5/presentation.pdf` — презентація (10 слайдів).
 - `docs/sprint5/retro-semester.md`, `tasks.md` — ретроспектива семестру і таблиця задач.
 
+## Як запустити тести
+
+Потрібні JDK 17 (Temurin) і Maven 3.9; докладно — `qa-autorate/README.md`.
+
+```
+git clone https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1.git
+cd tzyapz-sprint-1/qa-autorate
+mvn clean test                              # юніт-тести на модулі v1: Tests run: 55, Failures: 7
+mvn test -DexcludedGroups=none -Dgroups=ui  # WebDriver на demo: Tests run: 11, Failures: 0
+# регресія на v2: ті самі тести без змін
+rm -rf ../code/modules/autorate/v2/src/test && cp -r src/test ../code/modules/autorate/v2/src/test
+cd ../code/modules/autorate/v2 && mvn -q -B test   # Tests run: 55, Failures: 6
+```
+
+Те саме автоматично робить GitHub Actions «regression v1 vs v2» (`.github/workflows/regression-v2.yml`); звіти Surefire — `target/surefire-reports/`, збережені копії — `docs/sprint5/surefire-v1/`, `surefire-v2/`.
+
 ## Результат регресії v2
 
 Рішення **no-go**: відкритий Critical BUG-006 (#5) і регресійний BUG-020 (#20). Pass rate 84,1 %, покриття вимог 83,3 %. Деталі — `docs/sprint5/quality-report.pdf`, розділ 9.
