@@ -1,43 +1,59 @@
-# ТЗЯПЗ | АвтоРейт — Командний хаб (ФЕ-41)
+# ТЗЯПЗ | АвтоРейт — Командний хаб (ФЕ-41, команда Discovery)
 
-Продукт: «АвтоРейт» — каталог і рейтинг автомобілів.  
-Demo: https://buggy.justtestit.org
+Продукт: «АвтоРейт» — каталог і рейтинг автомобілів.
+Demo: https://buggy.justtestit.org · Трекер дефектів: [GitHub Issues](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues)
 
-## Команда
-- Баришполь Іван — @BetterCallvan
-- Куценко Дар'я — @krxdts
-- Рзяніна Валерія — @ceokitty
-- Сушинський Микола — @sushynskyimykolafe41
-- Потеряйло Вероніка — @veronica-ps
+## Команда і ролі
 
-## Структура 
+| ПІБ | GitHub | С1 | С2 | С3 | С4 | С5 |
+|---|---|---|---|---|---|---|
+| Потеряйло Вероніка | @veronica-ps | КТ | ТА | ІТ | СМ | АО |
+| Баришполь Іван | @BetterCallvan (у спринтах 1–3 також @1paf1) | СМ | АО | КТ | ТА | ІТ |
+| Сушинський Микола | @sushynskyimykolafe41-cmd | ІТ | СМ | АО | КТ | ТА |
+| Куценко Дар'я | @krxdts | ТА | ІТ | СМ | АО | КТ |
+| Рзяніна Валерія | @ceokitty | АО | КТ | ТА | ІТ | СМ |
 
-### `docs/sprint1/` (Спринт 1)
-- `audit.md` — Результати аудиту вимог.
-- `backlog.md` — Беклог продукту (User Stories).
-- `product.md` — Опис продукту.
-- `retro.md` — Протокол ретроспективи Спринту 1.
-- `tasks.md` — Задачі Спринту 1.
+КТ — Керівник тестування, ТА — Тест-аналітик, ІТ — Інженер з тестування, СМ — Скрам-майстер / рецензент, АО — Аудитор-опонент.
 
-### `docs/sprint2/` (Спринт 2)
-- `README.md` — Головний файл спринту з посиланнями на артефакти.
-- `retro-sprint2.md` — Протокол ретроспективи Спринту 2 у форматі Start/Stop/Continue.
-- `test-plan.md` — План тестування (7 рівнів, 16 типів тестування).
+## Структура
 
-### `docs/sprint3/` (Спринт 3)
-- `README.md` — Досьє якості v3: зміст, трекер, статистика Run 1, дефекти за severity і priority, покриття вимог.
-- `test-cases.xlsx` — 51 тест-кейс (аркуші Test cases, Coverage, Review, Test data).
-- `execution-log.xlsx` — Журнал виконання (аркуші Run 1, Environment).
-- `attachments/` — Знімки екрана до звітів BUG-001…BUG-012.
-- `audit.md` — Акт Аудитора-опонента.
-- `task-board.md`, `task-board.xlsx` — Таблиця розподілу задач і повна таблиця Скрам-майстра.
-- `retro.md` — Протокол ретроспективи Спринту 3.
-- Звіти про дефекти — [GitHub Issues з міткою sprint:3](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues?q=label%3A%22sprint%3A3%22); шаблон — `.github/ISSUE_TEMPLATE/bug_report.md`.
+### `docs/sprint1/` (Спринт 1 «Продукт і вимоги»)
+- `product.md` — паспорт продукту, ролі, 4 бізнес-процеси.
+- `backlog.md` — беклог (18 user stories, Google Sheets).
+- `bpmn/` — 4 BPMN-моделі (`.drawio` + `.png`) і протокол рецензування `review.md`.
+- `audit.md`, `tasks.md`, `retro.md` — акт аудиту, задачі, ретроспектива.
 
-- ### `qa-autorate/` (Спринт 4 — Автоматизація)
-- `README.md` — як зібрати й запустити юніт- і UI-тести, очікуваний результат, структура, автори.
-- `src/test/java/ua/kpi/tzyapz/autorate/` — юніт-тести JUnit 5 (27) для модуля v1; `ui/` — WebDriver-тести (11) за тест-кейсами спринта 3.
-- `selenium-ide/` — проєкт Selenium IDE (TC-004, TC-031) і експорт у Java.
-- `docs/` — матриця покриття, UI-сценарії, протокол Surefire, розділ досьє «Автоматизація», протокол відтворення, таблиця задач, ретро.
-- Дефекти модуля — [GitHub Issues з міткою module](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues?q=label%3Amodule); прогін тестів — вкладка Actions, «qa-autorate tests».
+### `docs/sprint2/` (Спринт 2 «Аудит вимог і стратегія тестування»)
+- `SRS-1.1.md` — виправлена специфікація з журналом змін.
+- `test-plan.md` — план тестування (7 рівнів, 24 типи: 16 застосовних, 8 незастосовних).
+- `README.md` — посилання на реєстр дефектів вимог і таблицю задач; `retro-sprint2.md` — ретроспектива.
 
+### `docs/sprint3/` (Спринт 3 «Тест-кейси та звіти про дефекти»)
+- `test-cases.xlsx` — 51 тест-кейс; `execution-log.xlsx` — журнал Run 1 і Run 2.
+- `attachments/` — знімки екрана до звітів про дефекти.
+- `README.md`, `audit.md`, `task-board.md`, `task-board.xlsx`, `retro.md`.
+- Звіти про дефекти demo — [issues з міткою sprint:3](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues?q=label%3A%22sprint%3A3%22): BUG-002…BUG-013 = issues #1–#12.
+
+### `qa-autorate/` (Спринт 4 «Автоматизація»)
+- `README.md` — як зібрати й запустити юніт- і UI-тести, очікуваний результат.
+- `src/test/java/ua/kpi/tzyapz/autorate/` — 27 юніт-тестів JUnit 5 (55 запусків); `ui/` — 11 WebDriver-тестів.
+- `selenium-ide/` — сценарій Selenium IDE TC-004.
+- `docs/` — матриця покриття, UI-сценарії, протокол Surefire, розділ «Автоматизація», аудит, задачі, ретро.
+- Дефекти модуля — [issues з міткою module](https://github.com/sushynskyimykolafe41-cmd/tzyapz-sprint-1/issues?q=label%3Amodule): BUG-014…BUG-020.
+
+### `code/modules/autorate/v2/` і `docs/sprint5/` (Спринт 5 «Регресія і звіт про якість»)
+- `code/modules/autorate/v2/` — модуль autorate-module 2.0.0 від розробників.
+- `.github/workflows/regression-v2.yml` — ті самі тести на v1 і v2, WebDriver на demo, порівняння.
+- `docs/sprint5/regression-plan.md` — план регресії, критерії go / no-go.
+- `docs/sprint5/runs/` — протоколи ручних прогонів і Selenium IDE.
+- `docs/sprint5/surefire-v1/`, `surefire-v2/`, `comparison.md` — звіти Surefire і порівняння по кожному тесту.
+- `docs/sprint5/regression-log.xlsx` — журнал регресії (118 кейсів); `defects-regression.md` — BUG-020 і верифікація дефектів модуля.
+- `docs/sprint5/traceability-matrix.xlsx` — матриця простежуваності (42 вимоги) з метриками.
+- `docs/sprint5/report/` — розділи звіту (markdown, по авторах); **`quality-report.docx` / `quality-report.pdf` — Звіт про якість продукту.**
+- `docs/sprint5/review-checklist.md`, `auditor-opinion.md` — рецензія і висновок аудитора.
+- `docs/sprint5/presentation.pdf` — презентація (10 слайдів).
+- `docs/sprint5/retro-semester.md`, `tasks.md` — ретроспектива семестру і таблиця задач.
+
+## Результат регресії v2
+
+Рішення **no-go**: відкритий Critical BUG-006 (#5) і регресійний BUG-020 (#20). Pass rate 84,1 %, покриття вимог 83,3 %. Деталі — `docs/sprint5/quality-report.pdf`, розділ 9.
